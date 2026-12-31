@@ -1,0 +1,7 @@
+rule,outcome,cycle,starts,share_percent
+3n - 1,cycle,1 2,3244,32.44
+3n - 1,cycle,5 14 7 20 10,3213,32.13
+3n - 1,cycle,17 50 25 74 37 110 55 164 82 41 122 61 182 91 272 136 68 34,3543,35.43
+7n + 1,cycle,1 8 4 2,82,0.82
+7n + 1,passed the limit,,9918,99.18
+3n + 1,cycle,1 4 2,10000,100.00
