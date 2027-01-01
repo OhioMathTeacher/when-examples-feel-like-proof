@@ -1,7 +1,7 @@
 # When examples feel like proof
 
-Materials for the chapter *When Examples Feel Like Proof: What Counts as Proof, and What Counts as Success with an AI
-Partner* by Zheng Yang, Michael Todd Edwards, Carlos A. Lopez Gonzalez, and Aaditya Paudel.
+Materials for the chapter *When Examples Feel Like Proof: What Counts as Proof, and What Counts as Success with an
+Onboard AI* by Zheng Yang, Michael Todd Edwards, Carlos A. Lopez Gonzalez, and Aaditya Paudel.
 
 A project of the [Technology Educator Alliance](https://mathaiproject.org/).
 
@@ -43,7 +43,7 @@ of the file.
 ## How to cite
 
 Yang, Z., Edwards, M. T., Lopez Gonzalez, C. A., & Paudel, A. (in press). When examples feel like proof: What
-counts as proof, and what counts as success with an AI partner. In M. T. Edwards,
+counts as proof, and what counts as success with an onboard AI. In M. T. Edwards,
 A. M. Moldavan, Z. Yang, & C. A. Lopez Gonzalez (Eds.), *Engaging mathematics learners with AI*. Contemporary
 Mathematics. American Mathematical Society.
 
