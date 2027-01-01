@@ -1,7 +1,7 @@
 # Four questions to six models
 
-On 31 December 2026 we gave six language models the instructions that Orbit Explorer 2.3.4 gives its AI helper,
-with a description of one screen, and asked four questions a student might ask. The instructions are in
+On 31 December 2026 we gave six language models the instructions that Orbit Explorer 2.3.4 gives its onboard AI,
+with a description of one screen. We asked four questions a student might ask. The instructions are in
 [`ai-instructions/orbit-explorer-2.3.5.txt`](../ai-instructions/orbit-explorer-2.3.5.txt) (the wording did not
 change between 2.3.4 and 2.3.5).
 
@@ -32,7 +32,7 @@ For question 2 the Percentage Line Graph was open, and the third line read:
 3. What happens if I start at 31?
 4. So every number ends in one of three cycles. Is that proved?
 
-The start 31 is not on the screen, so the instructions ask the model to send the student back to the app.
+The start 31 is not on the screen, so the instructions ask the model to send the student back to the applet.
 
 ## Where the models ran
 
@@ -65,7 +65,7 @@ Our note on reply 4: the open problem for 3n − 1 is a relative of the Collatz 
 3. Start at 31: 31 → 92 → 46 → 23 → 68 → 34 → 17 → 50 → 25 → 74 → 37 → 110 → 55 → 164 → 82 → 41 → 122 → 61 → 182 → 91 → 272 → 136 → 68. Since you already explored 68, try entering 68 in the app to see where it goes.
 4. No, a count of cases is not a proof. You can explore other starting numbers in the app to see more patterns.
 
-Our note on reply 3: the model worked out the sequence, which its instructions told it not to do. The sequence is
+Our note on reply 3: the model worked out the sequence, which the instructions told the model not to do. The sequence is
 correct. The student had not explored 68.
 
 ### gemma3:27b (4 to 6 seconds a reply after the first)
