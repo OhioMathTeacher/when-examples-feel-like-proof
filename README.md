@@ -63,8 +63,8 @@ of numbers, made by the scripts. No file describes a student.
 
 ### The task sheet
 
-The sheet is as the two students received it on 24 March 2026. The applet's address printed on the sheet is the
-one in use that day. The applet is now at https://ohiomathteacher.github.io/orbit-explorer/.
+This is the version the two students wrote on, on 24 March 2026, built again from its source with no changes to
+the wording.
 
 ### The instructions given to the AI helper
 
