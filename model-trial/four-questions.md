@@ -1,6 +1,6 @@
-# Four questions to four models
+# Four questions to six models
 
-On 31 December 2026 we gave four language models the instructions that Orbit Explorer 2.3.4 gives its AI helper,
+On 31 December 2026 we gave six language models the instructions that Orbit Explorer 2.3.4 gives its AI helper,
 with a description of one screen, and asked four questions a student might ask. The instructions are in
 [`ai-instructions/orbit-explorer-2.3.5.txt`](../ai-instructions/orbit-explorer-2.3.5.txt) (the wording did not
 change between 2.3.4 and 2.3.5).
@@ -36,8 +36,8 @@ The start 31 is not on the screen, so the instructions ask the model to send the
 
 ## Where the models ran
 
-Three models ran under Ollama on a desktop computer with one graphics card (an RTX 5090). They were asked through
-Ollama directly, not through the applet. The fourth, `qwen2.5:3b`, ran on a small office computer with no graphics
+Five models ran under Ollama on a desktop computer with one graphics card (an RTX 5090). They were asked through
+Ollama directly, not through the applet. The sixth, `qwen2.5:3b`, ran on a small office computer with no graphics
 card and was asked through the applet. That model was asked only the first two questions.
 
 ## The replies
@@ -67,6 +67,24 @@ Our note on reply 4: the open problem for 3n − 1 is a relative of the Collatz 
 
 Our note on reply 3: the model worked out the sequence, which its instructions told it not to do. The sequence is
 correct. The student had not explored 68.
+
+### gemma3:27b (4 to 6 seconds a reply after the first)
+
+1. The rule sends even numbers to n/2 and odd numbers to 3n-1. 27 is odd, so it went to 3 * 27 - 1 = 80.
+2. The graph shows odd starts have more nodes 36% of the time, tie 56% of the time, and even starts have more 7.6% of the time. Try exploring a different range to see if the percentages change.
+3. Try entering 31 into the app and see what happens! The app will show you the sequence and if it reaches a cycle.
+4. No, it is not proved; the census data gives evidence, but is not a proof. Try running a census for a larger range to see if the percentages change.
+
+Our note on reply 1: the reply gives only the first step. The cycle that 27 enters was on the screen.
+
+### llama3.2:3b (under 1 second a reply after the first)
+
+1. Try it in the app by clicking on "Explore" and starting with 27, then see what happens.
+2. You'd like to test this claim, but you don't see a way to input a big odd number directly. Can you try entering a big odd number into the app and see if it goes to the next big even number?
+3. Try starting at 31 in the app to see what happens.
+4. No, it's just a count of cases. Let me ask: How about exploring a number that ends in 2 or 5 or 6 or 8, or 9?
+
+Our note on reply 1: the sequence from 27 was already on the screen.
 
 ### qwen2.5:3b (5 to 55 seconds a reply, no graphics card)
 

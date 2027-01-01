@@ -27,8 +27,8 @@ Click any link to open the file in your browser.
 - [Odd starts against the next even number, up to one million](data/odd-even-census.csv)
 - [The scripts that made both files](scripts/)
 
-**A trial of four models**
-- [Four questions to four models](model-trial/four-questions.md): the questions and every reply
+**A trial of six models**
+- [Four questions to six models](model-trial/four-questions.md): the questions and every reply
 
 ## How to download everything
 
